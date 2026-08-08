@@ -1,0 +1,22 @@
+PyxCore 4.0.0 Language Only
+
+Removido:
+- site/
+- vscode-extension/
+- pyxcore_idle.py
+- run_idle.py
+- run_idle.cmd
+- pyxcore/lsp/
+
+Mantido:
+- compilador
+- runtime
+- stdlib
+- SQL
+- VM
+- IR
+- CLI
+- package tooling
+- testes
+- exemplos
+- docs técnicas

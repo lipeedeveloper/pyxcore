@@ -1,0 +1,7 @@
+{
+  "language": "PyxCore",
+  "version": "0.8.0",
+  "source": "/mnt/data/pyxcore_language_v0_8/examples/hello.pyx",
+  "status": "checked",
+  "ast": "Program(body=[FunctionDecl(name='main', params=[], param_types={}, return_type=None, body=[ExprStmt(expr=CallExpr(name='println', args=[LiteralExpr(value='Bem-vindo ao PyxCore!')])), LetStmt(name='nome', type_name='str', value=LiteralExpr(value='Mundo'), constant=True), ExprStmt(expr=CallExpr(name='println', args=[BinaryExpr(left=BinaryExpr(left=LiteralExpr(value='Olá, '), op='+', right=IdentifierExpr(name='nome')), op='+', right=LiteralExpr(value='!'))]))])])"
+}

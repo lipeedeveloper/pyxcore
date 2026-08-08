@@ -1,0 +1,6 @@
+services:
+  pyxcore:
+    build: .
+    command: pyx run examples/structs.pyx
+    volumes:
+      - .:/app
