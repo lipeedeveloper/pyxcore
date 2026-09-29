@@ -49,13 +49,13 @@ Esta build é **somente da linguagem**. Ela não inclui site, extensão VS Code 
 Repositório oficial:
 
 ~~~txt
-https://github.com/lipeedeveloper/pyxcore
+https://github.com/asklipe/pyxcore
 ~~~
 
 Clone o projeto:
 
 ~~~bash
-git clone https://github.com/lipeedeveloper/pyxcore.git
+git clone https://github.com/asklipe/pyxcore.git
 cd pyxcore
 ~~~
 
@@ -840,7 +840,7 @@ Este projeto pode ser distribuído sob a licença MIT.
 ~~~txt
 MIT License
 
-Copyright (c) 2026 Lipe Developer / Emanuel Felipe
+Copyright (c) 2026 asklipe / Emanuel Felipe
 ~~~
 
 ---
@@ -853,7 +853,7 @@ Copyright (c) 2026 Lipe Developer / Emanuel Felipe
 Se você gostou da PyxCore, considere deixar uma estrela no repositório:
 
 ~~~txt
-https://github.com/lipeedeveloper/pyxcore
+https://github.com/asklipe/pyxcore
 ~~~
 
 ---
